@@ -1,0 +1,264 @@
+###
+### CREATE GYM
+
+POST http://localhost:8080/gyms
+Content-Type: application/json
+
+{
+  "name": "FitLife Center",
+  "address": "Gdansk",
+  "phone": "111111111"
+}
+
+###
+POST http://localhost:8080/gyms
+Content-Type: application/json
+
+{
+  "name": "Fit Center",
+  "address": "Gdansk",
+  "phone": "123456789"
+}
+
+###
+
+
+### CREATE PLAN 1 FOR GYM 1
+POST http://localhost:8080/plans/1
+Content-Type: application/json
+
+{
+  "name": "Basic",
+  "type": "BASIC",
+  "price": 100,
+  "currency": "PLN",
+  "duration": 1,
+  "maxMembers": 10
+}
+###
+
+
+### CREATE PLAN 2 FOR GYM 1
+
+POST http://localhost:8080/plans/1
+Content-Type: application/json
+
+{
+  "name": "Premium",
+  "type": "PREMIUM",
+  "price": 200,
+  "currency": "EUR",
+  "duration": 3,
+  "maxMembers": 5
+}
+###
+
+
+### 8. CREATE PLAN 1 FOR GYM 2
+POST http://localhost:8080/plans/2
+Content-Type: application/json
+
+{
+  "name": "Starter",
+  "type": "BASIC",
+  "price": 90.01,
+  "currency": "GBP",
+  "duration": 1,
+  "maxMembers": 12
+}
+
+###
+
+GET http://localhost:8080/plans/2
+
+###
+
+
+### 12. REGITER MEMBERS
+POST http://localhost:8080/members/2
+Content-Type: application/json
+
+{
+  "name": "Jan Kowalski",
+  "email": "jan@test.com"
+}
+
+###
+
+POST http://localhost:8080/members/2
+Content-Type: application/json
+
+{
+  "name": "Anna Nowak",
+  "email": "anna@test.com"
+}
+
+###
+
+POST http://localhost:8080/members/2
+Content-Type: application/json
+
+{
+  "name": "Piotr Zielinski",
+  "email": "piotr@test.com"
+}
+
+###
+
+POST http://localhost:8080/members/2
+Content-Type: application/json
+
+{
+  "name": "Kasia Wisniewska",
+  "email": "kasia@test.com"
+}
+
+###
+
+POST http://localhost:8080/members/2
+Content-Type: application/json
+
+{
+  "name": "Tomasz Adamek",
+  "email": "tomasz@test.com"
+}
+
+###
+
+
+### 13. REGISTER 6TH MEMBER FOR  PLAN OF 5
+POST http://localhost:8080/members/2
+Content-Type: application/json
+
+{
+  "name": "Extra User",
+  "email": "extra@test.com"
+}
+
+###
+
+### 12. REGITER MEMBERS
+POST http://localhost:8080/members/2
+Content-Type: application/json
+
+{
+  "name": "Jan Kowalski",
+  "email": "jan@test.com"
+}
+
+###
+
+POST http://localhost:8080/members/2
+Content-Type: application/json
+
+{
+  "name": "Anna Nowak",
+  "email": "anna@test.com"
+}
+
+###
+
+POST http://localhost:8080/members/2
+Content-Type: application/json
+
+{
+  "name": "Piotr Zielinski",
+  "email": "piotr@test.com"
+}
+
+###
+
+POST http://localhost:8080/members/2
+Content-Type: application/json
+
+{
+  "name": "Kasia Wisniewska",
+  "email": "kasia@test.com"
+}
+
+###
+
+POST http://localhost:8080/members/2
+Content-Type: application/json
+
+{
+  "name": "Tomasz Adamek",
+  "email": "tomasz@test.com"
+}
+
+###
+
+
+###
+
+POST http://localhost:8080/members/1
+Content-Type: application/json
+
+{
+  "name": "Adam Malysz",
+  "email": "adam@test.com"
+}
+
+###
+
+POST http://localhost:8080/members/1
+Content-Type: application/json
+
+{
+  "name": "Robert Lewandowski",
+  "email": "robert@test.com"
+}
+
+###
+
+POST http://localhost:8080/members/1
+Content-Type: application/json
+
+{
+  "name": "Wojciech Szczesny",
+  "email": "wojciech@test.com"
+}
+
+###
+
+POST http://localhost:8080/members/1
+Content-Type: application/json
+
+{
+  "name": "Iga Swiatek",
+  "email": "iga@test.com"
+}
+
+###
+
+POST http://localhost:8080/members/1
+Content-Type: application/json
+
+{
+  "name": "Hubert Hurkacz",
+  "email": "hubert@test.com"
+}
+
+###
+POST http://localhost:8080/members/3
+Content-Type: application/json
+
+{
+  "name": "Rafał Brzozowski",
+  "email": "rafał@test.com"
+}
+###
+
+###
+GET http://localhost:8080/members/revenue
+###
+PUT http://localhost:8080/members/cancel/1
+###
+GET http://localhost:8080/members/revenue
+###
+PUT http://localhost:8080/members/2/change-plan/3
+
+###
+GET http://localhost:8080/members
+
+
